@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        <div class="card shadow-sm p-4 w-100" style="max-width: 500px;">
+            <h1 class="text-center mb-4 fs-3 fw-bold text-primary">Registration Page</h1>
+
+            <form id="signupForm">
+                <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                        <label for="Signup_firstName" class="form-label">First Name</label>
+                        <input type="text" class="form-control" id="Signup_firstName" name="firstName" placeholder="John" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="Signup_lastName" class="form-label">Last Name</label>
+                        <input type="text" class="form-control" id="Signup_lastName" name="lastName" placeholder="Doe" required>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="Signup_email" class="form-label">Username (Email)</label>
+                    <input type="email" class="form-control" id="Signup_email" name="email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                        <label for="Signup_password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="Signup_password" name="password" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="Signup_confirmPassword" class="form-label">Confirm Password</label>
+                        <input type="password" class="form-control" id="Signup_confirmPassword" name="confirmPassword" required>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <label for="Signup_gender" class="form-label">Gender</label>
+                        <select class="form-select" id="Signup_gender" name="gender" required>
+                            <option value="" disabled selected>Select</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="Signup_dob" class="form-label">DOB</label>
+                        <input type="date" class="form-control" id="Signup_dob" name="dob" required>
+                    </div>
+                </div>
+
+                <button type="submit" id="Signup_button" class="btn btn-primary w-100 py-2">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="Registration.js"></script>
+</body>
+</html>

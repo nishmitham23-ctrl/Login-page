@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Login Page</title>
+    
+    <!-- 1. Added Bootstrap CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+</head>
+<body class="bg-light"> <!-- Makes the page background a clean, soft gray -->
+
+    <!-- Centered layout box -->
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        
+        <!-- Login Card Wrapper -->
+        <div class="card p-4 shadow-sm" style="max-width: 400px; width: 100%;">
+            
+            <h1 class="text-center mb-4 fw-bold text-primary">Login</h1>
+            
+            <form>
+                <!-- Email Field Group -->
+                <div class="mb-3">
+                    <label for="Email" class="form-label fw-semibold">Username:</label>
+                    <input type="email" id="Email" name="Email" class="form-control" placeholder="name@example.com" required>
+                </div>
+                
+                <!-- Password Field Group -->
+                <div class="mb-3">
+                    <label for="Password" class="form-label fw-semibold">Password:</label>
+                    <div class="input-group">
+                    <input class="form-control" type="password" id="Password" name="Password" class="form-control" placeholder="••••••••" required>
+                    <button class="btn btn-outline-secondary" type="button" id="togglePassword">
+                            <i class="bi bi-eye-slash" id="toggleIcon"></i>
+                        </button>
+                </div>
+                </div>
+                
+                <!-- Submission Button (Stretches across full card width) -->
+                <div class="d-grid gap-2 mt-4">
+                    <button type="submit" id="LoginBtn" class="btn btn-primary btn-lg">Login</button>
+                </div>
+
+                <!-- Error Messages Styled nicely as red alert text if they appear -->
+                <div class="text-danger small mt-2 text-center">
+                    <label id="ErrorMessage"></label>
+                    <label id="Error"></label>
+                </div>
+            </form>
+            
+            <!-- Links Footer Section -->
+            <div class="text-center mt-3 border-top pt-3">
+                <p class="mb-1">
+                    <a href="Forgot_Password.html" id="Forgotpassword" class="text-decoration-none">Forgot password?</a>
+                </p>
+                <p class="mb-0 text-muted">
+                    Don't have an account? <a href="Registration.html" id="SignupLink" class="text-decoration-none fw-semibold">Sign up</a>
+                </p>
+            </div>
+
+        </div>
+    </div>
+    
+    <!-- 2. Added Bootstrap JS Bundle before the index.js script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="index.js"></script>
+    
+</body>
+</html>
